@@ -1,0 +1,11 @@
+* {
+    margin: 0;
+    border: 0;
+}
+
+#app {
+    display: flex;
+    flex-direction: column;
+    background-color: #fff7ad;
+    min-height: 100vh;
+}
